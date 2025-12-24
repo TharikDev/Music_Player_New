@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" restorationIdentifier="SurveyView" id="iN0-l3-epB" customClass="SurveyView" customModule="Music_Player" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="SBS-OO-c71">
+                    <rect key="frame" x="46.666666666666657" y="316" width="300" height="220"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Love Our App? " textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="txL-VP-vU8">
+                            <rect key="frame" x="20" y="37" width="260" height="21"/>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Thanks for being with us! " textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kK0-AJ-YTY">
+                            <rect key="frame" x="20" y="74" width="260" height="19.333333333333329"/>
+                            <fontDescription key="fontDescription" type="italicSystem" pointSize="16"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Help us improve! Take a moment to complete our quick survey." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="atD-Th-saf">
+                            <rect key="frame" x="20" y="117.33333333333333" width="260" height="33.666666666666671"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hEG-Ep-rbE">
+                            <rect key="frame" x="169" y="165" width="100" height="35"/>
+                            <color key="backgroundColor" red="0.86274509803921573" green="0.22352941176470587" blue="0.44705882352941173" alpha="1" colorSpace="calibratedRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="100" id="7st-9r-0dZ"/>
+                                <constraint firstAttribute="height" constant="35" id="INm-66-LfT"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Take Survey">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <integer key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="TakeSurvey_Action:" destination="iN0-l3-epB" eventType="touchUpInside" id="aCj-W8-eY6"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lLI-LB-yY9">
+                            <rect key="frame" x="31" y="165" width="100" height="35"/>
+                            <color key="backgroundColor" red="0.90196078431372551" green="0.90196078431372551" blue="0.90196078431372551" alpha="1" colorSpace="calibratedRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="35" id="NqP-Fk-Woa"/>
+                                <constraint firstAttribute="width" constant="100" id="iyg-sX-iZK"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="No, Thanks">
+                                <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <integer key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="No_Action:" destination="iN0-l3-epB" eventType="touchUpInside" id="881-HK-QSp"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="kK0-AJ-YTY" firstAttribute="top" secondItem="txL-VP-vU8" secondAttribute="bottom" constant="16" id="0VI-2Y-Hwo"/>
+                        <constraint firstAttribute="bottom" secondItem="hEG-Ep-rbE" secondAttribute="bottom" constant="20" id="7uf-VQ-P8a"/>
+                        <constraint firstItem="hEG-Ep-rbE" firstAttribute="centerX" secondItem="SBS-OO-c71" secondAttribute="centerX" constant="69" id="BLG-yo-Llf"/>
+                        <constraint firstAttribute="height" constant="220" id="CzZ-xt-QqP"/>
+                        <constraint firstItem="kK0-AJ-YTY" firstAttribute="leading" secondItem="SBS-OO-c71" secondAttribute="leading" constant="20" id="I5c-fY-dc0"/>
+                        <constraint firstAttribute="width" constant="300" id="LZD-LU-m3u"/>
+                        <constraint firstAttribute="trailing" secondItem="txL-VP-vU8" secondAttribute="trailing" constant="20" id="M2d-ov-YMn"/>
+                        <constraint firstItem="atD-Th-saf" firstAttribute="top" secondItem="kK0-AJ-YTY" secondAttribute="bottom" constant="24" id="Mqv-H6-y2r"/>
+                        <constraint firstItem="lLI-LB-yY9" firstAttribute="centerX" secondItem="SBS-OO-c71" secondAttribute="centerX" constant="-69" id="Ubm-Lj-L10"/>
+                        <constraint firstItem="atD-Th-saf" firstAttribute="leading" secondItem="SBS-OO-c71" secondAttribute="leading" constant="20" id="VlS-Fv-WcF"/>
+                        <constraint firstAttribute="bottom" secondItem="lLI-LB-yY9" secondAttribute="bottom" constant="20" id="fJ8-tB-ZbI"/>
+                        <constraint firstItem="txL-VP-vU8" firstAttribute="top" secondItem="SBS-OO-c71" secondAttribute="top" constant="37" id="jfg-uc-GiT"/>
+                        <constraint firstAttribute="trailing" secondItem="atD-Th-saf" secondAttribute="trailing" constant="20" id="vbe-Jl-0aN"/>
+                        <constraint firstItem="txL-VP-vU8" firstAttribute="leading" secondItem="SBS-OO-c71" secondAttribute="leading" constant="20" id="w6L-Ke-jIc"/>
+                        <constraint firstAttribute="trailing" secondItem="kK0-AJ-YTY" secondAttribute="trailing" constant="20" id="wXI-bo-GsK"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="10"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.29999999999999999" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="SBS-OO-c71" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="6SN-i3-1SD"/>
+                <constraint firstItem="SBS-OO-c71" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="AB2-zZ-0Ty"/>
+            </constraints>
+            <point key="canvasLocation" x="140" y="20"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

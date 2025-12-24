@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" restorationIdentifier="PopupFeedback" id="iN0-l3-epB" customClass="PopupFeedback" customModule="Music_Player" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" restorationIdentifier="Ad_FreePOpup" translatesAutoresizingMaskIntoConstraints="NO" id="xI7-Xz-WXg" customClass="Ad_FreePOpup" customModule="Music_Player" customModuleProvider="target">
+                    <rect key="frame" x="46.666666666666657" y="256" width="300" height="340"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ySk-UV-cen">
+                            <rect key="frame" x="50" y="234" width="200" height="35"/>
+                            <color key="backgroundColor" red="0.86274509799999999" green="0.21960784310000001" blue="0.4431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="200" id="Jpj-aQ-y1X"/>
+                                <constraint firstAttribute="height" constant="35" id="lGg-vY-VCC"/>
+                            </constraints>
+                            <color key="tintColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Yes, good!"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <integer key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="GoodBtn_Action:" destination="iN0-l3-epB" eventType="touchUpInside" id="bf7-nz-BBd"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qQj-OS-4Al">
+                            <rect key="frame" x="50" y="283" width="200" height="35"/>
+                            <color key="backgroundColor" red="0.90196078430000004" green="0.90196078430000004" blue="0.90196078430000004" alpha="1" colorSpace="calibratedRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="200" id="7Rg-8I-YVk"/>
+                                <constraint firstAttribute="height" constant="35" id="ZST-6Y-mOy"/>
+                            </constraints>
+                            <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Need Improvement"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <integer key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="Notnow_Action:" destination="iN0-l3-epB" eventType="touchUpInside" id="qsT-6o-PUF"/>
+                            </connections>
+                        </button>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Rectangle" translatesAutoresizingMaskIntoConstraints="NO" id="vJv-3O-Lfa">
+                            <rect key="frame" x="0.0" y="-24" width="300" height="220"/>
+                        </imageView>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="RadioImg" translatesAutoresizingMaskIntoConstraints="NO" id="cWf-cu-qfs">
+                            <rect key="frame" x="8" y="-4" width="284" height="218"/>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Vibing with our Music Player?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5wr-bl-6a3">
+                            <rect key="frame" x="20" y="40" width="260" height="52.666666666666657"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Laugh" translatesAutoresizingMaskIntoConstraints="NO" id="48J-rP-Nr7">
+                            <rect key="frame" x="130" y="114.66666666666669" width="40" height="40"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="ZF4-Z6-fir"/>
+                                <constraint firstAttribute="width" constant="40" id="ivT-yQ-b7q"/>
+                            </constraints>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" red="0.94117647059999998" green="0.94117647059999998" blue="0.94117647059999998" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="300" id="2N9-Hf-R3Z"/>
+                        <constraint firstAttribute="trailing" secondItem="vJv-3O-Lfa" secondAttribute="trailing" id="45y-Kp-8oi"/>
+                        <constraint firstItem="vJv-3O-Lfa" firstAttribute="top" secondItem="xI7-Xz-WXg" secondAttribute="top" constant="-24" id="D9I-Vr-pkk"/>
+                        <constraint firstItem="cWf-cu-qfs" firstAttribute="top" secondItem="xI7-Xz-WXg" secondAttribute="top" constant="-4" id="M7T-34-sVr"/>
+                        <constraint firstItem="ySk-UV-cen" firstAttribute="centerX" secondItem="xI7-Xz-WXg" secondAttribute="centerX" id="O2i-67-v7Y"/>
+                        <constraint firstItem="48J-rP-Nr7" firstAttribute="top" secondItem="5wr-bl-6a3" secondAttribute="bottom" constant="22.000000000000028" id="R5C-T0-iBE"/>
+                        <constraint firstItem="ySk-UV-cen" firstAttribute="top" secondItem="cWf-cu-qfs" secondAttribute="bottom" constant="20" id="SHy-K9-BEi"/>
+                        <constraint firstItem="qQj-OS-4Al" firstAttribute="centerX" secondItem="xI7-Xz-WXg" secondAttribute="centerX" id="SJs-Q3-uBo"/>
+                        <constraint firstItem="ySk-UV-cen" firstAttribute="top" secondItem="vJv-3O-Lfa" secondAttribute="bottom" constant="38" id="Sah-Tq-pNX"/>
+                        <constraint firstItem="vJv-3O-Lfa" firstAttribute="leading" secondItem="xI7-Xz-WXg" secondAttribute="leading" id="UgR-An-EuQ"/>
+                        <constraint firstItem="48J-rP-Nr7" firstAttribute="centerX" secondItem="xI7-Xz-WXg" secondAttribute="centerX" id="Uh6-AE-Qud"/>
+                        <constraint firstItem="5wr-bl-6a3" firstAttribute="top" secondItem="xI7-Xz-WXg" secondAttribute="top" constant="40" id="aoN-3c-EV8"/>
+                        <constraint firstAttribute="trailing" secondItem="cWf-cu-qfs" secondAttribute="trailing" constant="8" id="eRS-lQ-uBi"/>
+                        <constraint firstAttribute="height" constant="340" id="nTa-6k-o3E"/>
+                        <constraint firstItem="5wr-bl-6a3" firstAttribute="leading" secondItem="xI7-Xz-WXg" secondAttribute="leading" constant="20" id="p3u-og-Col"/>
+                        <constraint firstAttribute="bottom" secondItem="qQj-OS-4Al" secondAttribute="bottom" constant="22" id="tPS-Gd-dDP"/>
+                        <constraint firstItem="qQj-OS-4Al" firstAttribute="top" secondItem="ySk-UV-cen" secondAttribute="bottom" constant="14" id="xLW-Go-MwY"/>
+                        <constraint firstAttribute="trailing" secondItem="5wr-bl-6a3" secondAttribute="trailing" constant="20" id="xZQ-6Q-ojc"/>
+                        <constraint firstItem="cWf-cu-qfs" firstAttribute="leading" secondItem="xI7-Xz-WXg" secondAttribute="leading" constant="8" id="xep-Ca-yfI"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="10"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.40000000000000002" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="xI7-Xz-WXg" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="MCw-KI-iJJ"/>
+                <constraint firstItem="xI7-Xz-WXg" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="j6c-e2-LGr"/>
+            </constraints>
+            <connections>
+                <outlet property="GoodBtn" destination="ySk-UV-cen" id="6Rq-GQ-hK9"/>
+                <outlet property="NotnowBtn" destination="qQj-OS-4Al" id="3wq-GI-PBL"/>
+            </connections>
+            <point key="canvasLocation" x="139.69465648854961" y="19.718309859154932"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="Laugh" width="200" height="200"/>
+        <image name="RadioImg" width="984" height="984"/>
+        <image name="Rectangle" width="1448" height="984"/>
+    </resources>
+</document>

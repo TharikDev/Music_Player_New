@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22758" systemVersion="23C64" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="AllPlayList" representedClassName="AllPlayList" syncable="YES" codeGenerationType="class">
+        <attribute name="listName" optional="YES" attributeType="String"/>
+        <attribute name="songUrl" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Favorite" representedClassName="Favorite" syncable="YES" codeGenerationType="class">
+        <attribute name="songUrl" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="MoreAppApi" representedClassName="MoreAppApi" syncable="YES" codeGenerationType="class">
+        <attribute name="appId" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="appName" optional="YES" attributeType="String"/>
+        <attribute name="apptype" optional="YES" attributeType="String"/>
+        <attribute name="appurl" optional="YES" attributeType="String"/>
+        <attribute name="developed_by" optional="YES" attributeType="String"/>
+        <attribute name="thumburl" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="MoreBookApi" representedClassName="MoreBookApi" syncable="YES" codeGenerationType="class">
+        <attribute name="book_age" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="book_description" optional="YES" attributeType="String"/>
+        <attribute name="book_id" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="book_name" optional="YES" attributeType="String"/>
+        <attribute name="book_published_by" optional="YES" attributeType="String"/>
+        <attribute name="book_url" optional="YES" attributeType="String"/>
+        <attribute name="bookThumbURL" optional="YES" attributeType="String"/>
+        <attribute name="storeTitle" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Paymentdate" representedClassName="Paymentdate" syncable="YES" codeGenerationType="class">
+        <attribute name="endDate" optional="YES" attributeType="String"/>
+        <attribute name="productId" optional="YES" attributeType="String"/>
+        <attribute name="startDate" optional="YES" attributeType="String"/>
+        <attribute name="transactionId" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="PlaylistName" representedClassName="PlaylistName" syncable="YES" codeGenerationType="class">
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="songs" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
+</model>

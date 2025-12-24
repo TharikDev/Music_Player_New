@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="BGImageView" customModule="Music_Player" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="EDK-yi-y9p">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                </imageView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OCS-HO-VBe">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="EDK-yi-y9p" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="16X-Pm-IY1"/>
+                <constraint firstAttribute="trailing" secondItem="EDK-yi-y9p" secondAttribute="trailing" id="ABM-dI-g25"/>
+                <constraint firstItem="OCS-HO-VBe" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Oq6-88-Eae"/>
+                <constraint firstItem="OCS-HO-VBe" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="arI-o9-jkl"/>
+                <constraint firstItem="EDK-yi-y9p" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="eDz-UN-qsP"/>
+                <constraint firstItem="OCS-HO-VBe" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="nVO-6j-fBe"/>
+                <constraint firstAttribute="bottom" secondItem="EDK-yi-y9p" secondAttribute="bottom" id="s4q-Kk-BTz"/>
+                <constraint firstAttribute="bottom" secondItem="OCS-HO-VBe" secondAttribute="bottom" id="ycH-Fj-Wsh"/>
+            </constraints>
+            <connections>
+                <outlet property="stageImage" destination="EDK-yi-y9p" id="YS5-y1-iq5"/>
+                <outlet property="stageLabel" destination="OCS-HO-VBe" id="qPp-Mc-9S3"/>
+            </connections>
+            <point key="canvasLocation" x="136.64122137404578" y="19.718309859154932"/>
+        </view>
+    </objects>
+</document>

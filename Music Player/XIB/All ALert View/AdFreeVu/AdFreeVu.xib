@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" restorationIdentifier="AdFreeVu" id="iN0-l3-epB" customClass="AdFreeVu" customModule="Music_Player" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" restorationIdentifier="Ad_FreePOpup" translatesAutoresizingMaskIntoConstraints="NO" id="4az-OA-CEs" customClass="Ad_FreePOpup" customModule="Music_Player" customModuleProvider="target">
+                    <rect key="frame" x="46.666666666666657" y="326" width="300" height="200"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Get 3 days of Ad-Free Bliss!" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Qm1-bf-E02">
+                            <rect key="frame" x="39.666666666666671" y="20" width="220.33333333333331" height="24"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="24" id="VVu-2K-eXg"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="L7G-XP-arR">
+                            <rect key="frame" x="20" y="54" width="260" height="83"/>
+                            <string key="text">Want an ad-free experience? 
+It's that simple - Share the app, say goodbye to ads for the next 3 days and enjoy nonstop tunes!</string>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZP1-ma-yYq">
+                            <rect key="frame" x="109.66666666666669" y="147" width="170" height="35"/>
+                            <color key="backgroundColor" red="0.86274509799999999" green="0.21960784310000001" blue="0.4431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="35" id="Ez9-By-WiA"/>
+                                <constraint firstAttribute="width" constant="170" id="nIl-A8-8C1"/>
+                            </constraints>
+                            <color key="tintColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Share for Ad-Free"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <integer key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="Share_Action:" destination="iN0-l3-epB" eventType="touchUpInside" id="Jgv-Eu-ksa"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QBT-l5-4K4">
+                            <rect key="frame" x="19.333333333333336" y="147" width="77" height="35"/>
+                            <color key="backgroundColor" red="0.90196078430000004" green="0.90196078430000004" blue="0.90196078430000004" alpha="1" colorSpace="calibratedRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="77" id="BLJ-2V-O6J"/>
+                                <constraint firstAttribute="height" constant="35" id="Ynq-jC-jgA"/>
+                            </constraints>
+                            <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Later"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <integer key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="Later_Action:" destination="iN0-l3-epB" eventType="touchUpInside" id="Hpq-jY-Gtd"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" red="0.94117647059999998" green="0.94117647059999998" blue="0.94117647059999998" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstItem="ZP1-ma-yYq" firstAttribute="centerX" secondItem="4az-OA-CEs" secondAttribute="centerX" constant="44.666666666666686" id="66x-gB-tKR"/>
+                        <constraint firstItem="Qm1-bf-E02" firstAttribute="centerX" secondItem="4az-OA-CEs" secondAttribute="centerX" id="7ZG-4a-8v0"/>
+                        <constraint firstAttribute="bottom" secondItem="QBT-l5-4K4" secondAttribute="bottom" constant="18" id="GW7-NX-DUY"/>
+                        <constraint firstItem="L7G-XP-arR" firstAttribute="top" secondItem="Qm1-bf-E02" secondAttribute="bottom" constant="10" id="JqM-gO-Jzk"/>
+                        <constraint firstItem="ZP1-ma-yYq" firstAttribute="top" secondItem="L7G-XP-arR" secondAttribute="bottom" constant="10" id="L9r-wM-G1a"/>
+                        <constraint firstItem="L7G-XP-arR" firstAttribute="leading" secondItem="4az-OA-CEs" secondAttribute="leading" constant="20" id="N7Q-8B-Kj4"/>
+                        <constraint firstAttribute="bottom" secondItem="ZP1-ma-yYq" secondAttribute="bottom" constant="18" id="OJb-h2-d0n"/>
+                        <constraint firstAttribute="trailing" secondItem="L7G-XP-arR" secondAttribute="trailing" constant="20" id="U0P-cy-k5D"/>
+                        <constraint firstItem="QBT-l5-4K4" firstAttribute="centerX" secondItem="4az-OA-CEs" secondAttribute="centerX" constant="-92.166666666666657" id="bjw-5H-bYA"/>
+                        <constraint firstAttribute="width" constant="300" id="kWD-lP-0zV"/>
+                        <constraint firstItem="Qm1-bf-E02" firstAttribute="top" secondItem="4az-OA-CEs" secondAttribute="top" constant="20" id="xAz-hC-NsG"/>
+                        <constraint firstAttribute="height" constant="200" id="xZH-RU-JfL"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="10"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.40000000000000002" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="4az-OA-CEs" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="gKK-aW-bdI"/>
+                <constraint firstItem="4az-OA-CEs" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="mFI-bN-b8h"/>
+            </constraints>
+            <connections>
+                <outlet property="AlertView" destination="4az-OA-CEs" id="VSk-BK-cfe"/>
+            </connections>
+            <point key="canvasLocation" x="-10" y="20"/>
+        </view>
+    </objects>
+</document>
